@@ -1,0 +1,11 @@
+{
+  "name": "lich-lab-revive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Node.js project that depends on url-regex, a dead package, for testing Lich's revivals and recordings.",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "url-regex": "5.0.0"
+  }
+}
