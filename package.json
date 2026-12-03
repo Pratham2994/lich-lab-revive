@@ -4,8 +4,13 @@
   "private": true,
   "description": "A Node.js project that depends on url-regex, a dead package, for testing Lich's revivals and recordings.",
   "license": "MIT",
-  "scripts": { "test": "node --test" },
+  "scripts": {
+    "test": "node --test"
+  },
   "dependencies": {
-    "url-regex": "5.0.0"
+    "url-regex": "file:./.lich/revivals/url-regex"
+  },
+  "overrides": {
+    "url-regex": "file:./.lich/revivals/url-regex"
   }
 }
